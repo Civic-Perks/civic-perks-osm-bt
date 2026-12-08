@@ -79,7 +79,48 @@ The cities and towns this repository names — **2 cities**, **101 towns** and 1
 | Rothpa | town | 27.7286 | 91.1406 |
 | Satsam | town | 27.4615 | 89.3555 |
 | Serphu | town | 27.7104 | 91.2040 |
-
-The other 43 towns are in the same files, in name order within their part.
+| Shongang Rong | town | 27.7663 | 91.1231 |
+| Sipsu | town | 27.0073 | 88.8799 |
+| Tangsa | town | 27.7026 | 91.1460 |
+| Thimyul | town | 27.7206 | 91.1491 |
+| Tongtongpa | town | 27.6948 | 91.2081 |
+| Trashiyangtse | town | 27.6105 | 91.4983 |
+| Tsholing | town | 27.7481 | 91.1019 |
+| Yodra Goenpa | town | 27.6741 | 91.1404 |
+| Yusipang | town | 27.4637 | 89.7110 |
+| Zhamling | town | 27.7642 | 91.1187 |
+| Zhemgang | town | 27.2146 | 90.6569 |
+| ་བསམ་རྩེ | town | 26.8993 | 89.0913 |
+| ཀྲོང་གསར་ | town | 27.5016 | 90.5076 |
+| ཁུ་རུ་ཐང་། | town | 27.5508 | 89.8708 |
+| གསང་སྦས་ | town | 27.1682 | 89.1038 |
+| གསར་སྤང་རྫོང་ཁག་Sarpang | town | 26.8658 | 90.2690 |
+| དགེ་ལེགས་ཕུ་ | town | 26.8704 | 90.4856 |
+| དཔག་བསམ་ཁ། | town | 26.8415 | 89.4456 |
+| དབང་འདུས་ཕོ་བྲང་ | town | 27.4883 | 89.9006 |
+| པདམ་དགའ་ཚལ | town | 27.0318 | 91.4266 |
+| ཕུན་ཚོགས་གླིང། | town | 26.8640 | 89.3837 |
+| བཀང་ལུང་། | town | 27.2873 | 91.5261 |
+| བཀྲ་ཤིས་སྒང་། | town | 27.3313 | 91.5521 |
+| བསམ་གྲུབ་ལྗོངས་མཁར་ | town | 26.7980 | 91.5042 |
+| བསྟང་འབྲུག | town | 27.1223 | 88.8731 |
+| བྱ་ཀར་ | town | 27.5496 | 90.7527 |
+| མགར་ས | town | 27.9058 | 89.7294 |
+| མེ་རག་ | town | 27.3017 | 91.8580 |
+| མོང་སྒར | town | 27.2763 | 91.2375 |
+| རང་བྱུང་ | town | 27.3605 | 91.6696 |
+| ལུང་གཉིས་Kyichu | town | 27.4394 | 89.3798 |
+| ལྷུན་རྩེ | town | 27.6645 | 91.1883 |
+| སག་སྟེང་ | town | 27.4038 | 91.9237 |
+| སྤན་བང་། | town | 26.8504 | 90.9617 |
+| སྤུ་ན་ཁ་ | town | 27.5843 | 89.8593 |
+| ཧཱ། | town | 27.3701 | 89.2917 |
+| 基伍乡 | town | 27.5707 | 89.0813 |
+| 巴夏乡 | town | 27.3223 | 89.0065 |
+| 曲塘乡 | town | 27.6049 | 89.1035 |
+| 杰罗布镇 | town | 27.9809 | 90.8944 |
+| 查玛乡 | town | 27.5321 | 89.0298 |
+| 洞曲乡 | town | 27.3068 | 89.0076 |
+| 邦嘎乡 | town | 27.4973 | 89.0105 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
